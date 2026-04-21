@@ -1,0 +1,15 @@
+/workspaces/demoPull/bin/Debug/net8.0/InventarioApp
+/workspaces/demoPull/bin/Debug/net8.0/InventarioApp.deps.json
+/workspaces/demoPull/bin/Debug/net8.0/InventarioApp.runtimeconfig.json
+/workspaces/demoPull/bin/Debug/net8.0/InventarioApp.dll
+/workspaces/demoPull/bin/Debug/net8.0/InventarioApp.pdb
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.AssemblyInfoInputs.cache
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.AssemblyInfo.cs
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.csproj.CoreCompileInputs.cache
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.sourcelink.json
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.dll
+/workspaces/demoPull/obj/Debug/net8.0/refint/InventarioApp.dll
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.pdb
+/workspaces/demoPull/obj/Debug/net8.0/InventarioApp.genruntimeconfig.cache
+/workspaces/demoPull/obj/Debug/net8.0/ref/InventarioApp.dll
