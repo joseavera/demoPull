@@ -17,7 +17,7 @@ class Program {
         MensajeSolidario nota = new MensajeSolidario();
         
         // Le damos un valor real
-        nota.Texto = "¡Gracias por cuidar el parque de la escuela! ";
+        nota.Texto = "¡Gracias por cuidar la cancha de upaep ";
 
         // Usamos el objeto
         nota.Mostrar();
